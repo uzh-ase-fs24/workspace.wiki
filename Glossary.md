@@ -6,3 +6,6 @@ A user that is signed up to the application and has created a profile is subsequ
 
 ## Quizzees
 Quizzees are the people that are subscribed to a users content. Other social media networks call them followers or subscribers. Quizzees have to be accepted by each user to be able to view and interact with the location riddles of the user.
+
+## Arena
+Arenas are location riddles grouped by a certain theme or topic where quizzers can post and solve location riddles. An example would be "Beaches Arena" where quizzers post pictures only taken at beaches 🏖️.
