@@ -28,3 +28,9 @@
 - User Service -> Manage User Profile Data
 - LocationRiddle Service -> Manage posted Location Riddles -> post location riddles, get feed, ...
 - Score Service -> Manage the score a user gets for a specific location riddle and the score a user has overall.
+  - PUT /
+  - GET /scores 
+  - GET /scores/users/{{user_id}}
+  - GET /scores/location-riddles/{{riddle_id}}
+  - GET /scores/users/{{user_id}}/location-riddles/{{riddle_id}}
+
