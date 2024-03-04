@@ -15,8 +15,8 @@
   - GET /location-riddles
   - POST /location-riddles/{{id}}/ratings 
   - POST /location-riddles/{{id}}/comments
-  - POST /location-riddles/{{id}}/guesses 
-    -> Response contains location riddle solution
+  - POST /location-riddles/{{id}}/guesses \n
+    -> Response contains location riddle solution \\
     -> Check with auth that a user can only guess once 
     -> Service makes a call on the score service to calculate a score for a guess 
     -> Score is saved in the score service 
