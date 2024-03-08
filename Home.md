@@ -1,1 +1,1 @@
-Welcome to the whami wiki!
+Welcome to the findMe wiki!
