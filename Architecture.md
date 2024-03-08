@@ -1,2 +1,2 @@
 # AWS architecture
-[aws cloud architecture]!(findMe_aws_architecture.drawio)
+![aws cloud architecture](diagrams/findMe_aws_architecture.drawio.png)
