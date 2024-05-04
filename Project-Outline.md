@@ -1,12 +1,3 @@
-## Tech Stack
-
-- Frontend: Ionic with angular
-- Backend: AWS with python
-- Auth: AWS Cognito
-  -> Angular integration: https://rodrigokamada.medium.com/authentication-using-the-amazon-cognito-to-an-angular-application-591eea4f4275
-
-
-
 ## Planned Views & corresponding Requests
 - SignUp/Login
   - GET /users/exists?username=test -> check if a user exists
