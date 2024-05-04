@@ -1,7 +1,7 @@
 
 
 
-# FindMe Architecture
+# Architecture
 ## AWS services 
 This section explains the key decisions regarding the used AWS services in our application.
 
