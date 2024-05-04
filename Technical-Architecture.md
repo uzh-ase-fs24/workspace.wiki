@@ -1,4 +1,5 @@
 
+
 # FindMe Architecture
 ## AWS services 
 This section explains the key decisions regarding the used AWS services in our application.
@@ -34,7 +35,11 @@ Both the microservices are provided with their own S3 storage. Amazon S3 offers 
 
 
 
+# Tech Stack
 
+**Python.** We decided to use python as our backend language since it allows the easy and quick creation of backend code and offers libraries such as the **AWS powertools** that facilitate the integration with AWS services.
+
+**Ionic, Angular (TypeScript).** As our application leverages smartphone capabilities, such as camera access and location services, we decided to build a mobile application. To develop our mobile app across various platforms, we chose the Ionic framework. Ionic allows for native-like mobile development without having to learn platform-specific languages like Swift. Thanks to Ionic, we could select the well known Angular for the frontent. Angular is one of the most common frameworks when it comes to frontend (typescript) development.
 
 # Local Development
 [[/diagrams/findMe_local_development.drawio.png]]
