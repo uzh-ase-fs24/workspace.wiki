@@ -38,7 +38,7 @@ Both the microservices are provided with their own S3 storage. Amazon S3 offers 
 
 
 
-# Tech Stack & Software Development Tools 
+# Software Development Tools
 [[/diagrams/findMe_local_development.drawio.png]]
 ## Localstack
 **[Localstack](https://www.localstack.cloud)** is used for emulating the whole AWS cloud architecture locally. The tool spins up a docker container which can then be used for spinning up further containers for the single services.
@@ -47,6 +47,9 @@ Both the microservices are provided with their own S3 storage. Amazon S3 offers 
 
 ## Serverless
 For defining, creating and connecting the AWS services, we use [**serverless**](https://www.serverless.com/). With serverless, one can deploy infrastructure and code with one single command. Thanks to this tool, our whole architecture is defined in more or less one YAML file. The advantage of it is that we can use the same file for deployment to different environments. The serverless-localstack plugin allows the seemless integration with Localstack, allowing an easier local development.
+
+# Tech Stack
+
 ## Python
 We decided to use python as our backend language since it allows the easy and quick creation of backend code and offers libraries such as the **AWS powertools** that facilitate the integration with AWS services.
 
