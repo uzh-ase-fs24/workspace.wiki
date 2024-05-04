@@ -36,5 +36,5 @@ Both the microservices are provided with their own S3 storage. Amazon S3 offers 
 
 
 
-# Local development
+# Local Development
 [[/diagrams/findMe_local_development.drawio.png]]
