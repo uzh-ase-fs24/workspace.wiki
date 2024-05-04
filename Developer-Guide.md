@@ -1,5 +1,6 @@
 
 
+
 # FindMe Architecture
 ## AWS services 
 This section explains the key decisions regarding the used AWS services in our application.
@@ -35,11 +36,22 @@ Both the microservices are provided with their own S3 storage. Amazon S3 offers 
 
 
 
-# Tech Stack
 
-**Python.** We decided to use python as our backend language since it allows the easy and quick creation of backend code and offers libraries such as the **AWS powertools** that facilitate the integration with AWS services.
 
-**Ionic, Angular (TypeScript).** As our application leverages smartphone capabilities, such as camera access and location services, we decided to build a mobile application. To develop our mobile app across various platforms, we chose the Ionic framework. Ionic allows for native-like mobile development without having to learn platform-specific languages like Swift. Thanks to Ionic, we could select the well known Angular for the frontent. Angular is one of the most common frameworks when it comes to frontend (typescript) development.
-
-# Local Development
+# Tech Stack & Software Development Tools 
 [[/diagrams/findMe_local_development.drawio.png]]
+## Localstack
+**[Localstack](https://www.localstack.cloud)** is used for emulating the whole AWS cloud architecture locally. The tool spins up a docker container which can then be used for spinning up further containers for the single services.
+
+**[Docker](https://www.docker.com)** is a software for isolating applications with the help of container virtualisation. Docker simplifies the deployment of applications because containers containing all the necessary packages can be easily transported and installed as files on different computers/servers.
+
+## Serverless
+For defining, creating and connecting the AWS services, we use [**serverless**](https://www.serverless.com/). With serverless, one can deploy infrastructure and code with one single command. Thanks to this tool, our whole architecture is defined in more or less one YAML file. The advantage of it is that we can use the same file for deployment to different environments. The serverless-localstack plugin allows the seemless integration with Localstack, allowing an easier local development.
+## Python
+We decided to use python as our backend language since it allows the easy and quick creation of backend code and offers libraries such as the **AWS powertools** that facilitate the integration with AWS services.
+
+## Ionic,  (TypeScript) 
+As our application leverages smartphone capabilities, such as camera access and location services, we decided to build a mobile application. To develop our mobile app across various platforms, we chose the Ionic framework. Ionic allows for native-like mobile development without having to learn platform-specific languages like Swift.
+
+## Angular
+Thanks to Ionic, we could select the well known Angular for the frontend. Angular is one of the most common frameworks when it comes to frontend (typescript) development. 
