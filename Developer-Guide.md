@@ -1,6 +1,7 @@
 
 
 
+
 # Architecture
 ## AWS services 
 This section explains the key decisions regarding the used AWS services in our application.
@@ -47,6 +48,9 @@ Both the microservices are provided with their own S3 storage. Amazon S3 offers 
 
 ## Serverless
 For defining, creating and connecting the AWS services, we use [**serverless**](https://www.serverless.com/). With serverless, one can deploy infrastructure and code with one single command. Thanks to this tool, our whole architecture is defined in more or less one YAML file. The advantage of it is that we can use the same file for deployment to different environments. The serverless-localstack plugin allows the seemless integration with Localstack, allowing an easier local development.
+
+## OpenAPI
+For automatically generating an API documentation, we are using [OpenAPI](https://www.openapis.org). OpenAPI is a tool that generates a simple view for all Rest-Endpoints facilitating front-end developers' lives by showing what endpoints are exposed and what their expected values are. OpenAPI (formerly known as Swagger) nicely integrates with AWS powertools, thus requiring minimal additional effort by the developers for documentation. 
 
 # Tech Stack
 
