@@ -3,10 +3,9 @@
 
 
 # Architecture
+[[/diagrams/findMe_aws_architecture.drawio.png]]
 ## AWS services 
 This section explains the key decisions regarding the used AWS services in our application.
-
-[[/diagrams/findMe_aws_architecture.drawio.png]]
 
 ### AWS Lambda
 
