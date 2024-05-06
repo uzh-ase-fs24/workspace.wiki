@@ -7,8 +7,9 @@ In this game, users post photos containing a geolocation. Other users then have 
 
 
 
-1. [User Guide](https://github.com/uzh-ase-fs24/workspace/wiki/02.-User-Guide)
-2. [Architecture & Tech Stack](https://github.com/uzh-ase-fs24/workspace/wiki/03.-Architecture-&-Tech-Stack)
-3. [Developer Guide](https://github.com/uzh-ase-fs24/workspace/wiki/04.-Developer-Guide)
-4. [Glossary](https://github.com/uzh-ase-fs24/workspace/wiki/05.-Glossary)
-5. [Changelog](https://github.com/uzh-ase-fs24/workspace/wiki/06.-Changelog)
+1. [User Guide](https://github.com/uzh-ase-fs24/workspace/wiki/01.-User-Guide)
+2. [Architecture & Tech Stack](https://github.com/uzh-ase-fs24/workspace/wiki/02.-Architecture-&-Tech-Stack)
+3. [Developer Guide](https://github.com/uzh-ase-fs24/workspace/wiki/03.-Developer-Guide)
+4. [Glossary](https://github.com/uzh-ase-fs24/workspace/wiki/04.-Glossary)
+5. [Changelog](https://github.com/uzh-ase-fs24/workspace/wiki/05.-Changelog)
+6. [Project Organization](https://github.com/uzh-ase-fs24/workspace/wiki/06.-Project-Organization)
