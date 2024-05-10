@@ -7,7 +7,7 @@ In this game, users post photos containing a geolocation. Other users then have 
 
 
 
-1. [User Guide](01.-User-Guide.md)
+1. [User Guide](https://github.com/uzh-ase-fs24/workspace/wiki/01.-User-Guide)
 2. [Architecture & Tech Stack](https://github.com/uzh-ase-fs24/workspace/wiki/02.-Architecture-&-Tech-Stack)
 3. [Developer Guide](https://github.com/uzh-ase-fs24/workspace/wiki/03.-Developer-Guide)
 4. [Glossary](https://github.com/uzh-ase-fs24/workspace/wiki/04.-Glossary)
